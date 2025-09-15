@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="4" name="hello-world">
+  <DisplayName>Hello World</DisplayName>
+  <Description>An example API proxy.</Description>
+  <CreatedAt>1757904577867</CreatedAt>
+  <LastModifiedAt>1757904789837</LastModifiedAt>
+  <BasePaths>/hello-world</BasePaths>
+  <Policies>
+    <Policy>ML-log</Policy>
+    <Policy>JWT-verify-jwt</Policy>
+    <Policy>KVM-get-jwt-key</Policy>
+  </Policies>
+  <ProxyEndpoints>
+    <ProxyEndpoint>default</ProxyEndpoint>
+  </ProxyEndpoints>
+  <TargetEndpoints>
+    <TargetEndpoint>default</TargetEndpoint>
+  </TargetEndpoints>
+</APIProxy>

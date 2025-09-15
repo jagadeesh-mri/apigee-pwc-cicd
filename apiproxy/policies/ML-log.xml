@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<MessageLogging continueOnError="false" enabled="true" name="ML-log">
+  <DisplayName>ML-log</DisplayName>
+  <CloudLogging>
+    <LogName>projects/{organization.name}/logs/{messageid}</LogName>
+    <Message contentType="application/json">{"{message.queryparam.key}": "{message.queryparam.value}"}</Message>
+    <Labels>
+      <Label>
+        <Key>test</Key>
+        <Value>test123</Value>
+      </Label>
+      <Label>
+        <Key>myapigee</Key>
+        <Value>myapigee123</Value>
+      </Label>
+    </Labels>
+    <ResourceType>api</ResourceType>
+  </CloudLogging>
+</MessageLogging>
